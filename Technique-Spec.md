@@ -14,6 +14,10 @@
 - strengthBuff : float => modificateur de force
 - vitalityBuff : float => modificateur de vitalité
 - staminaBuff : float => modificateur d'endurance
+- visionRangeBuff : float => modificateur de portée de vision(en %)
+- vibrationRangeBuff : float => modificateur de portée de détection des vibrations (en %)
+- heatRangeBuff : float => modificateur de portée de détection de chaleur (en %)
+- smellRangeBuff : float => modificateur de portée de détection des odeurs (en %)
 ## Actions
 - enableGotoHold : bool => rend disponible les actions Goto et Hold
 - enableStrike : bool => rend disponible l'action Strike
