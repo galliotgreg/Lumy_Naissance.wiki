@@ -2,18 +2,24 @@
 
 
 # Component
-## Generic attrs
+## Generic
 - id : int => identifieur unique
 - name : String => Nom du composant
 - color : {Red, Blue, Green}
 - prodCost : int => Cout de production
 - buyCost : int => Cout d'achat
-## Actions Attr
+## Passive Buffs
+- moveSpeedBuff : float => modificateur de vitesse de déplacement
+- actionSpeedBuff : float => modificateur de vitesse d'action
+- strengthBuff : float => modificateur de force
+- vitalityBuff : float => modificateur de vitalité
+- staminaBuff : float => modificateur d'endurance
+## Actions
 - enableGotoHold : bool => rend disponible les actions Goto et Hold
 - enableStrike : bool => rend disponible l'action Strike
 - enablePickDrop : bool => rend disponible les actions Pick et Drop
 - enableLay : bool => rend disponible l'action Lay
-## Sensors Attr
+## Sensors
 - visionRange : float => Distance jusqu'à laquelle l'environnement est vu
 - vibrationRange : float => Distance jusqu'à laquelle les vibrations sont détectées
 - heatRange : float => Distance jusqu'à laquelle la chaleurs est détectée
