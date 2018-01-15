@@ -2,9 +2,14 @@
 
 ## Caste
 
+Une caste est le modèle d'une unité. Le nombre et la nature des castes est entièrement personnalisable (moyennant un coût d'ADN). Le joueur commence la partie avec 2 castes (reine et ouvrier), Il peut dupliquer ces castes pour créer deux filles qui en sont la copie parfaite. Une caste est composé de composants qui changent les propriétés de ses unité.
+
 ## Agent/Unité 
 
+Une unité est un représentant d'une des castes composant l'espèce. Une unité type est définit selon trois choses : Ses attributs (statistiques comme la vitesse), Ses sensors (les informations à sa dispositions), et ses actions atomiques (ce qu'il peut faire durant la partie).
+
 ## Espèce
+Toutes les castes appartiennent à une espèce. L'espèce correspond à toutes les castes qui seront utilisées dans une partie. On peut posséder plusieurs espèces mais une seule est active à la fois. En changeant d'espèce, on change toutes les castes et par définition toutes les unités qui seront implémentés. 
 
 ## MC : Modèle Comportemental
 
