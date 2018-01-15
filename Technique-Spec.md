@@ -5,7 +5,7 @@
 ## Generic
 - id : int => identifieur unique
 - name : String => Nom du composant
-- color : {Red, Blue, Green}
+- color : {Red, Blue, Green, ColorLess}
 - prodCost : int => Cout de production
 - buyCost : int => Cout d'achat
 ## Passive Buffs
