@@ -20,6 +20,8 @@ Il y a une espèce qui est composée de caste. Chaque unité de l'armée apparti
 
 ## Comment régler une partie en cas de match nuls ? 
 
+## Un composant permettant de traverser un obstacle doit il provoquer un changement dans le MC ou le path-finding s'adapte automatiquement ? 
+
 # 3. Autres 
 
 ## Détails de la législation quant à la revente de données ? 
