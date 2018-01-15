@@ -1,5 +1,6 @@
 # 1. Point vocabulaire
 
+
 ## Caste
 
 Une caste est le modèle d'une unité. Le nombre et la nature des castes est entièrement personnalisable (moyennant un coût d'ADN). Le joueur commence la partie avec 2 castes (reine et ouvrier), Il peut dupliquer ces castes pour créer deux filles qui en sont la copie parfaite. Une caste est composé de composants qui changent les propriétés de ses unité.
@@ -10,6 +11,10 @@ Une unité est un représentant d'une des castes composant l'espèce. Une unité
 
 ## Espèce
 Toutes les castes appartiennent à une espèce. L'espèce correspond à toutes les castes qui seront utilisées dans une partie. On peut posséder plusieurs espèces mais une seule est active à la fois. En changeant d'espèce, on change toutes les castes et par définition toutes les unités qui seront implémentés. 
+
+## Composant 
+
+Un composant agit directement sur les unités d'une Caste. Il peut modifier tout ou une partie des propriétés d'une unité. En ajoutant certains composant on débloque de nouveau comportement dans le MC. 
 
 ## MC : Modèle Comportemental
 
