@@ -26,7 +26,9 @@ Le MC ou modèle comportemental est le comportement que l'on vas créer pour qu'
 
 Il y a une espèce qui est composée de caste. Chaque unité de l'armée appartient à une caste.
 
-## Tous les opérateurs sont-ils manipulables par le joueur ? 
+## Tous les opérateurs sont-ils manipulables par le joueur ?
+
+Oui tous les opérateurs sont manipulables. Même si dans les premiers pas du joueurs les Macro-Composants les cachent ils seront tous accessible au fur et à mesure de sa progression. 
 
 ## Comment régler une partie en cas de match nuls ? 
 
