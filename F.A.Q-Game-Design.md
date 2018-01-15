@@ -1,6 +1,6 @@
 # 1. Point vocabulaire
 
-## MC ? : Modèle Comportemental
+## MC : Modèle Comportemental
 
 Le MC ou modèle comportemental est le comportement que l'on vas créer pour qu'il soit implémenté par une unité dans une partie. Chaque caste possède son propre MC. C'est l'intelligence d'une unité.  
 
