@@ -18,6 +18,10 @@
 - vibrationRangeBuff : float => modificateur de portée de détection des vibrations (en %)
 - heatRangeBuff : float => modificateur de portée de détection de chaleur (en %)
 - smellRangeBuff : float => modificateur de portée de détection des odeurs (en %)
+- visionIndetectable : bool => l'unité est indétectable visuellement
+- vibrationIndetectable : bool => l'unité est indétectable aux vibrations
+- heatIndetectable : bool => l'unité est indétectable à la chaleur
+- smellIndetectable : bool => l'unité est indétectable à l'odeur
 ## Actions
 - enableGotoHold : bool => rend disponible les actions Goto et Hold
 - enableStrike : bool => rend disponible l'action Strike
