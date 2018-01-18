@@ -25,6 +25,12 @@
     - chaque élément du tableau se défini de la manière suivante
     - vec: pos => position de la ressource
     - color: color => couleur de la ressource
+- ref[]: traces => traces dans le champs de perception
+    - chaque élément du tableau se défini de la manière suivante
+    - vec[]: points => points définissant la trace
+    - color: color => couleur de la trace
+    - scal: age => age de la trace (temps depuis sa création)
+    
 # Component
 ## Generic
 - id : int => identifieur unique
