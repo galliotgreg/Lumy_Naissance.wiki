@@ -1,8 +1,8 @@
 # Context
 - ref[]: enemies => enemis dans le champs de perception
 - ref: self => l'unité qui execute le MC
- - vec:curPos => position de l'unité
- - vec:trgPos => destination de l'unité
+    - vec:curPos => position de l'unité
+    - vec:trgPos => destination de l'unité
 # Component
 ## Generic
 - id : int => identifieur unique
