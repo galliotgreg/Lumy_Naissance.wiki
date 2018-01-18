@@ -15,6 +15,9 @@
     - scal: pickRange => portée de saisie
 - ref: home => base de l'espèce dont l'unité qui exécute le MC est un représentant
     - vec: pos => position de la base
+    - scal: rRes => ressources rouges à disposition
+    - scal: gRes => ressources vertes à disposition
+    - scal: bRes => ressources bleues à disposition
     - ref: population => dictionnaire stoquant les différentes populations indexées par cast
         - scal: [cast1Name] => nombre de représentants de la caste [cast1Name]
         - scal: [cast2Name] => nombre de représentants de la caste [cast2Name]
