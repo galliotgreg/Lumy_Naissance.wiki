@@ -4,13 +4,15 @@
 - ref[]: gRes => ressources vertes dans le champs de perception
 - ref[]: bRes => ressources bleues dans le champs de perception
 - ref: self => l'unité qui execute le MC
-    - vec:curPos => position de l'unité
-    - vec:trgPos => destination de l'unité
+    - vec: curPos => position de l'unité
+    - vec: trgPos => destination de l'unité
     - scal: vitality => vitalité de l'unité
     - scal: strength => force de l'unité
     - scal: stamina => endurance de l'unité
     - scal: actSpd => vitesse d'action de l'unité
     - scal: moveSpd => vitesse de déplacement de l'unité
+- ref: home => base de l'espèce dont l'unité qui exécute le MC est un représentant
+    - vec: pos => position de la base
 # Component
 ## Generic
 - id : int => identifieur unique
