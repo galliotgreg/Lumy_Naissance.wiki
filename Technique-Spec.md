@@ -3,6 +3,11 @@
 - ref: self => l'unité qui execute le MC
     - vec:curPos => position de l'unité
     - vec:trgPos => destination de l'unité
+    - scal: vitality => vitalité de l'unité
+    - scal: strength => force de l'unité
+    - scal: stamina => endurance de l'unité
+    - scal: actSpd => vitesse d'action de l'unité
+    - scal: moveSpd => vitesse de déplacement de l'unité
 # Component
 ## Generic
 - id : int => identifieur unique
