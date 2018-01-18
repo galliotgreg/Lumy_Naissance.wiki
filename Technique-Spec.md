@@ -11,6 +11,8 @@
     - scal: moveSpd => vitesse de déplacement de l'unité
     - scal: nbItemMax => nombre max de ressources transportables
     - scal: nbItem => nombre de ressources transportées
+    - scal: atkRange => portée d'attaque
+    - scal: pickRange => portée de saisie
 - ref: home => base de l'espèce dont l'unité qui exécute le MC est un représentant
     - vec: pos => position de la base
     - ref: population => dictionnaire stoquant les différentes populations indexées par cast
