@@ -1,9 +1,6 @@
 # Context
-- ref[]: enemies => enemis dans le champs de perception
-- ref[]: rRes => ressources rouges dans le champs de perception
-- ref[]: gRes => ressources vertes dans le champs de perception
-- ref[]: bRes => ressources bleues dans le champs de perception
 - ref: self => l'unité qui execute le MC
+    - txt: cast => nom de la caste de l'unité
     - vec: curPos => position de l'unité
     - vec: trgPos => destination de l'unité
     - scal: vitality => vitalité de l'unité
@@ -11,8 +8,13 @@
     - scal: stamina => endurance de l'unité
     - scal: actSpd => vitesse d'action de l'unité
     - scal: moveSpd => vitesse de déplacement de l'unité
+    - scal: capacity => nombre de ressources
 - ref: home => base de l'espèce dont l'unité qui exécute le MC est un représentant
     - vec: pos => position de la base
+- ref[]: enemies => enemis dans le champs de perception
+- ref[]: rRes => ressources rouges dans le champs de perception
+- ref[]: gRes => ressources vertes dans le champs de perception
+- ref[]: bRes => ressources bleues dans le champs de perception
 # Component
 ## Generic
 - id : int => identifieur unique
