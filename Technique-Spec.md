@@ -21,9 +21,10 @@
     - chaque élément du tableau est une référence analogue à self 
 - ref[]: allies=> alliés dans le champs de perception
     - chaque élément du tableau est une référence analogue à self 
-- ref[]: rRes => ressources rouges dans le champs de perception
-- ref[]: gRes => ressources vertes dans le champs de perception
-- ref[]: bRes => ressources bleues dans le champs de perception
+- ref[]: resources => ressources rouges dans le champs de perception
+    - chaque élément du tableau se défini de la manière suivante
+    - vec: pos => position de la ressource
+    - color: color => couleur de la ressource
 # Component
 ## Generic
 - id : int => identifieur unique
