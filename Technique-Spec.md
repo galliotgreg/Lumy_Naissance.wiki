@@ -35,7 +35,7 @@
 ## Generic
 - id : int => identifieur unique
 - name : String => Nom du composant
-- color : {Red, Blue, Green, ColorLess}
+- color : Color32 => Couleur du composant. Autre chose que (255, 0, 0), (0, 255, 0) ou (0, 0, 255) équivaut à incolor
 - prodCost : int => Cout de production
 - buyCost : int => Cout d'achat
 ## Passive Buffs
