@@ -3,9 +3,11 @@
 * Granularité minimum = 1h
 * Granularité max = 2d
 * Valider avec son Lead son estimation
+* Après chaque imputation, mettre le lien (du drive, etc...) de la production/livrable en commentaire.
+
 # Quand imputer ?
 * Au minimum : tous les jours
 * À la fin de chaque tâche
-* Après chaque imputation, mettre le lien (du drive, etc...) de la production/livrable en commentaire.
+
 # RAF
 Reste à faire : estimer à chaque fin de journée ce qu'il reste à faire sur la tâche et combien de temps cela va prendre.
