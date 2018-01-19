@@ -2,7 +2,7 @@
 * Création de sous-tâches avec estimation du temps pour les sous-tâches
 * Granularité minimum = 1h
 * Granularité max = 2d
-* Valider avec son Lead son estimation# Quand imputer ?
+* Valider avec son Lead son estimation
 # Quand imputer ?
 * Au minimum : tous les jours
 * À la fin de chaque tâche
