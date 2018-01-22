@@ -27,6 +27,9 @@ Oui, tous les opérateurs sont manipulables. Même si durant les premiers pas du
 
 ## Un composant permettant de traverser un obstacle doit-il provoquer un changement dans le MC, ou le path-finding s'adapte-t-il automatiquement ? 
 
+##Pourquoi le nombre de parties quotidiennes en JcJ est il limité?
+C'est une considération technique. Enregistrer une partie coûte énormément de mémoire. Pour éviter que les serveurs ne soient saturés, il est nécessaire de limiter le nombre de parties quotidiennes que les joueurs peuvent lancer.
+
 # 3. Autres 
 
 ## Détails de la législation quant à la revente de données ? 
