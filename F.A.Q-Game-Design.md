@@ -21,13 +21,13 @@ Le MC, ou modèle comportemental, est le comportement que l'on va créer pour qu
 Il y a une espèce, qui est composée de castes. Chaque unité de l'armée appartient à une caste.
 
 ## Tous les opérateurs sont-ils manipulables par le joueur ?
-Oui, tous les opérateurs sont manipulables. Même si durant les premiers pas du joueurs les macro-composants les cachent, ils seront tous accessible au fur et à mesure de sa progression. 
+Oui, tous les opérateurs sont manipulables. Même s'ils sont cachés par les macro-composants durant les premiers pas du joueurs, ils seront tous accessibles au fur et à mesure de sa progression. 
 
 ## Comment régler une partie en cas de match nuls ? 
 
 ## Un composant permettant de traverser un obstacle doit-il provoquer un changement dans le MC, ou le path-finding s'adapte-t-il automatiquement ? 
 
-##Pourquoi le nombre de parties quotidiennes en JcJ est il limité?
+## Pourquoi le nombre de parties quotidiennes en JcJ est il limité?
 C'est une considération technique. Enregistrer une partie coûte énormément de mémoire. Pour éviter que les serveurs ne soient saturés, il est nécessaire de limiter le nombre de parties quotidiennes que les joueurs peuvent lancer.
 
 # 3. Autres 
