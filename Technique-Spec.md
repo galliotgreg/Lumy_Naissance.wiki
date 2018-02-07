@@ -26,7 +26,7 @@
     - chaque élément du tableau est une référence analogue à self 
 - ref[]: allies=> alliés dans le champs de perception
     - chaque élément du tableau est une référence analogue à self 
-- ref[]: resources => ressources rouges dans le champs de perception
+- ref[]: resources => ressources dans le champs de perception
     - chaque élément du tableau se défini de la manière suivante
     - vec: pos => position de la ressource
     - color: color => couleur de la ressource
