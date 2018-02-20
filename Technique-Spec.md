@@ -1,4 +1,10 @@
 # Context
+- ref: game => information générales sur la partie
+    - scal: seamSize => taille des gisements
+    - scal: caveMultiplier => coefficient multiplicateur de la quantité de ressource de départ
+    - scal: totalTime => durée de la partie
+    - scal: time => temps ecoulé depuis le début de la partie
+    - scal: maxPop => population maximale
 - ref: self => l'unité qui execute le MC
     - txt: cast => nom de la caste de l'unité
     - vec: curPos => position de l'unité
