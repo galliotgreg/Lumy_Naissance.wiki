@@ -42,7 +42,6 @@
 - name : String => Nom du composant
 - color : Color32 => Couleur du composant. Autre chose que (255, 0, 0), (0, 255, 0) ou (0, 0, 255) équivaut à incolor
 - prodCost : int => Cout de production
-- buyCost : int => Cout d'achat
 ## Passive Buffs
 - moveSpeedBuff : float => modificateur de vitesse de déplacement
 - actionSpeedBuff : float => modificateur de vitesse d'action
