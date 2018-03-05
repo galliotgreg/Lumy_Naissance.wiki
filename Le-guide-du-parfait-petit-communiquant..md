@@ -70,7 +70,7 @@ Il est essentiel de ne pas sous-estimer les crises, et surtout sur les réseaux 
 ![](https://i.imgur.com/cEMouj9.png)
 
 Il est également important de prendre en considération l'évolution des interactions sociales des utilisateurs composants notre public sur les réseaux sociaux. En effet, depuis fin 2016, l'émancipation de la norme sociale dite "genderfluid" a causé plusieurs soucis aux community managers : qu'on la cautionne ou non, cette nouvelle bulle sociale comporte plus de risques de crise, car ce qui peut l'offenser n'est pas exactement connu, mais ce n'est qu'un exemple parmi tant d'autres.
-Comme mentionner au début de cette page : **Prenez en considération votre cible, et adaptez vous en conséquence**
+Comme mentionner au début de cette page : **Prenez en considération votre cible, et adaptez vous en conséquence**.
 
 Et voilà, désormais vous avez toutes les bases pour assurer une communication efficace en considérant ses tenants et aboutissants.
 
