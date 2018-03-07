@@ -3,3 +3,5 @@
 - (3) Détailler les tâche au besoin pour permettre (1) et (2)
 - (4) NE PAS PUSH LES STUBS (si vous avec besoins de boutons, panels, scripts de manière temporaire pour faciliter le dev c'est très bien. Mais il faut les retirer avant de push)
 - (5) NE PAS PUSH LES Debug.Log("") que vous utilisez pour débugger. Cela rend la console illisible.
+- (6) Dans le cas ou vous auriez des stubs utiles tout au long du projet (les chapeaux, les ranges etc...) on peut violer (4). Il faut pour cela, il faut obligatoirement implémenter leur logique de prise en compte. A savoir, regarder la valeur du flag DebugManager.debug et activer/desactiver tous les composant stub en consequence.
+- (7) Tous les scrips et gameObject implementant un stub doivent être només DEBUG_XXXXX
