@@ -24,9 +24,13 @@
     - scal: rRes => ressources rouges à disposition
     - scal: gRes => ressources vertes à disposition
     - scal: bRes => ressources bleues à disposition
-    - ref: population => dictionnaire stoquant les différentes populations indexées par cast
+    - ref: population => dictionnaire estoquant les différentes populations indexées par cast
         - scal: [cast1Name] => nombre de représentants de la caste [cast1Name]
         - scal: [cast2Name] => nombre de représentants de la caste [cast2Name]
+        - ...
+    - ref: cost => dictionnaire estoquant le coût d'un représentant d'une caste
+        - scal: [cast1Name] => cout d'un représentant de la caste [cast1Name]
+        - scal: [cast2Name] => cout d'un représentant de la caste [cast2Name]
         - ...
 - ref[]: enemies => ennemis dans le champs de perception
     - chaque élément du tableau est une référence analogue à self 
