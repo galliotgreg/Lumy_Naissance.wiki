@@ -29,11 +29,11 @@
         - scal: [cast2Name] => nombre de représentants de la caste [cast2Name]
         - ...
     - ref: cost => dictionnaire estoquant le coût des représentants d'une caste
-        - ref: [cast1Name] => dictionnaire contenant le cout d'un représentant de la caste [cast1Name]:
+        - ref: [cast1Name] => dictionnaire contenant le coût d'un représentant de la caste [cast1Name]:
             - scal: [Red] => cout de resources rouges
             - scal: [Green] => cout de resources verts
             - scal: [Blue] => cout de resources bleus
-        - ref: [cast2Name] => dictionnaire contenant le cout d'un représentant de la caste [cast1Name]
+        - ref: [cast2Name] => dictionnaire contenant le coût d'un représentant de la caste [cast2Name]
         - ...
 - ref[]: enemies => ennemis dans le champs de perception
     - chaque élément du tableau est une référence analogue à self 
